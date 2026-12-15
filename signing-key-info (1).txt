@@ -1,0 +1,10 @@
+Keep this file and signing.keystore in a safe place. You'll need these files if you want to upload future versions of your PWA to the Google Play Store.
+
+Key store file: signing.keystore
+Key store password: akx7_GcykyUU
+Key alias: my-key-alias
+Key password: akx7_GcykyUU
+Signer's full name: Stick Archers Admin
+Signer's organization: Stick Archers: 300 Missions
+Signer's organizational unit: Engineering
+Signer's country code: US
